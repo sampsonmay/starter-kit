@@ -1,0 +1,11 @@
+{
+    "name": "SM - BackOfficeLoader",
+    "alias": "SM.BackOfficeLoader",
+    "extensions": [
+        {
+         "type": "backofficeEntryPoint",
+         "alias": "SM.BackOfficeLoaderEntryPoint",
+         "js": "/App_Plugins/SM.BackOfficeLoader/index.js"
+        }
+    ]
+}

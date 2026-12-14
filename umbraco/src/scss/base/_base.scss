@@ -3,30 +3,25 @@
 :root {
     --font: #{$font};
 
-    --page-width: 160rem;
+    --page-width: #{rem(1600)};
     
-    --grid-margins: 2rem;
+    --grid-margins: #{rem(20)};
     --grid-cols: 6;
-    --grid-gutter: 2rem;
+    --grid-gutter: #{rem(20)};
 
-    --module-space: 6rem;
-    --header-height: 7.2rem;
+    --module-space: #{rem(60)};
+    --header-height: #{rem(72)};
 
     @media screen and ($bp-md) {
-        --grid-margins: 4rem;
+        --grid-margins: #{rem(40)};
         --grid-cols: 12;
 
-        --module-space: 8rem;
+        --module-space: #{rem(80)};
     }
     
     @media screen and ($bp-xl) {
-        --grid-margins: 8rem;
+        --grid-margins: #{rem(80)};
     }
-}
-
-
-* {
-    box-sizing: border-box;
 }
 
 
@@ -36,7 +31,6 @@ body {
 }
 
 html {
-    font-size: 62.5%;
     -moz-osx-font-smoothing: grayscale;
     -webkit-font-smoothing: antialiased;
     scroll-behavior: smooth;
@@ -49,7 +43,7 @@ body {
     font-weight: 300;
     line-height: 1;
 
-    // Remove the scrollbar and make body overflow hidden when certain classes are applied
+    // Off canvas open
     &[class*='oc-'] {
         height: 100%;
         overflow: clip;
@@ -59,7 +53,7 @@ body {
 .site {
     display: flex;
     flex-direction: column;
-    @include font-size();
+    @include font-size($base-font-size, $base-line-height);
     min-height: 100%;
     position: relative;
     width: 100%;

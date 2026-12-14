@@ -1,14 +1,28 @@
 @use "./settings" as *;
 @use 'sass:math';
 
-// Font Size (REM)
+// Measurements (PX -> REM)
 // ----------------------------
-@mixin font-size($size: $base-font-size, $line-height: $base-line-height, $letterspacing: false) {
-    $rem-size: math.div($size, 10);
-    font-size: $rem-size + rem;
-    line-height: math.div($line-height, 10) + rem;
+@function rem($px, $base: 16) {
+    @return math.div($px, $base) * 1rem;
+}
+
+
+// Font Size (PX -> REM)
+// ----------------------------
+@mixin font-size($size, $line-height: null, $letterspacing: null) {
+    font-size: math.div($size, $base) * 1rem;
+
+    @if $line-height {
+        @if math.is-unitless($line-height) {
+            line-height: math.div($line-height, $base) * 1rem;
+        } @else {
+            line-height: $line-height;
+        }
+    }
+
     @if $letterspacing {
-        letter-spacing: math.div($letterspacing, $size) + em;
+        letter-spacing: math.div($letterspacing, $size) * 1em;
     }
 }
 

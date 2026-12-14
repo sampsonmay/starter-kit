@@ -2,7 +2,7 @@
 
 .container {
     margin: 0 auto;
-    min-width: 36rem;
+    min-width: rem(360);
     padding-left: var(--grid-margins);
     padding-right: var(--grid-margins);
     max-width: calc(var(--page-width) + calc(var(--grid-margins) * 2));

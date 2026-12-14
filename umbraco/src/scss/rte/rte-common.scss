@@ -1,0 +1,49 @@
+@use "../settings" as *;
+
+// Tokens
+.tiptap {
+    @include tokens;
+}
+
+// Base
+.tiptap {
+    @include font-size($base-font-size, $base-line-height);
+    color: $default;
+    font-family: $font;
+    font-weight: 300;
+
+    @include rich-text;
+}
+
+// Inline blocks
+.tiptap umb-rte-block {
+    margin-block: rem(30);
+}
+
+// Cookiebot declaration
+.tiptap [data-cookie-declaration] {
+    border: 1px dashed currentColor;
+    border-radius: rem(10);
+    display: block;
+    height: rem(48);
+    margin-block: rem(40);
+    position: relative;
+    width: 100%;
+
+    &::after {
+        @include font-size(14, 18);
+        content: "Cookie declaration table from Cookiebot";
+        display: block;
+        font-weight: 700;
+        position: absolute;
+        text-align: center;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 100%;
+    }
+}
+
+// Fixes
+.tiptap img.ProseMirror-separator {
+    display: none !important;
+}

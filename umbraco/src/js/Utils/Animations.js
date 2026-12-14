@@ -9,7 +9,6 @@ const batchEnter = (els, opts) => {
         start: 'top 80%',
         onEnter: batch => gsap.from(batch, {
             autoAlpha: 0,
-            opacity: 0,
             stagger: 0.1,
             duration: 1,
             ...opts
@@ -42,7 +41,7 @@ export const initAnimations = () => {
 
 export const callbackAnimations = (el) => {
     
-    const items = el ? el.querySelectorAll(".item:not([style])") : document.querySelectorAll(".item");
+    const items = el ? el.querySelectorAll("[data-animate-item]:not([style])") : document.querySelectorAll("[data-animate-item]");
     if(items.length) {
         batchEnter(items, {
             x: 100

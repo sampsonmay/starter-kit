@@ -1,0 +1,135 @@
+@use "./settings" as *;
+@use "./mixins" as *;
+@use "./typography" as *;
+
+// Rich text (front end .editor and backoffice .tiptap)
+@mixin rich-text {
+
+    // Spacing
+    > * {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    > * + * {
+        margin-top: 1.5em;
+    }
+
+    > :is(h2, h3, h4, h5, h6) {
+        margin-top: 2em;
+    }
+
+    > :is(h2, h3, h4, h5, h6) + * {
+        margin-top: 1em;
+    }
+
+    > :first-child {
+        margin-top: 0;
+    }
+
+
+    // Headings
+    h2 { @include headline-large; }
+    h3 { @include headline-medium; }
+    h4 { @include headline-small; }
+    h5, h6 { @include body-large; font-weight: 700; }
+
+    .intro { @include body-large; }
+    .footnote { @include body-small; }
+
+
+    // Links
+    a {
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
+
+        &:hover, &:focus-visible {
+            text-decoration: none;
+        }
+    }
+
+
+    // Lists
+    ul, ol {
+        padding-left: 1.5em;
+    }
+
+    ul {
+        list-style: disc;
+    }
+
+    ol {
+        list-style: decimal;
+    }
+
+    li + li,
+    li > :is(ul, ol) {
+        margin-top: 0.5em;
+    }
+
+
+    // Blockquotes
+    blockquote {
+        border-left: 3px solid currentColor;
+        margin-left: 0;
+        margin-right: 0;
+        padding-left: 1.5em;
+    }
+
+
+    // Rules
+    hr {
+        border: 0;
+        border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+    }
+
+
+    // Tables
+    .table {
+        overflow-x: auto;
+    }
+
+    table {
+        border-collapse: collapse;
+        min-width: 100%;
+    }
+
+    th, td {
+        border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+        padding: 0.75em 1em;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    th {
+        font-weight: 700;
+    }
+
+
+    // Images
+    figure {
+        margin-inline: 0;
+    }
+
+    figure p {
+        margin: 0;
+    }
+
+    img {
+        height: auto;
+        max-width: 100%;
+    }
+
+    figcaption {
+        @include body-small;
+        padding-top: rem(10);
+    }
+
+
+    // Embeds
+    iframe {
+        aspect-ratio: 16 / 9;
+        height: auto;
+        width: 100%;
+    }
+}

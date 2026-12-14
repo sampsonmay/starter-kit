@@ -1,5 +1,3 @@
-import { debounce } from 'lodash';
-
 // CSS Import
 import '../scss/main.scss';
 
@@ -11,13 +9,5 @@ import Navigation from './Modules/Navigation';
 
     Header();
     Navigation();
-
-    // Keep track of the viewport height, fo elements that need to be 100% on mobile.
-    let vh = window.innerHeight * 0.01;
-    document.documentElement.style.setProperty('--vh', `${vh}px`);
-    window.addEventListener("resize", debounce(() => {
-        let vh = window.innerHeight * 0.01;
-        document.documentElement.style.setProperty('--vh', `${vh}px`);
-    }, 200));
 
 })();

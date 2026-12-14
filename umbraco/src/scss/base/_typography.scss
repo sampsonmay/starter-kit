@@ -45,7 +45,7 @@ a {
 
 // Paragraphs
 p {
-    margin: 0 0 2rem;
+    margin: 0 0 rem(20);
 
     &:last-child {
         margin-bottom: 0;

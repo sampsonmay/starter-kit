@@ -1,2 +1,6 @@
+@use "../settings" as *;
+
 // Tokens
-:root {}
+:root {
+    @include tokens;
+}

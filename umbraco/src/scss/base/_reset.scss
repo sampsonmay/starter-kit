@@ -1,0 +1,61 @@
+@use "../settings" as *;
+
+// Reset
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+body {
+    margin: 0;
+}
+
+blockquote,
+dd,
+dl,
+figure {
+    margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid;
+    color: inherit;
+    height: 0;
+}
+
+small {
+    font-size: 80%;
+}
+
+textarea:not([rows]) {
+    min-height: 10em;
+}
+
+:target {
+    scroll-margin-block: calc(var(--header-height) + #{rem(24)});
+}

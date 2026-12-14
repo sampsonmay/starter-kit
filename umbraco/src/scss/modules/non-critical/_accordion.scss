@@ -10,14 +10,14 @@
     &__header {
         color: black;
         display: flex;
-        gap: 2rem;
+        gap: rem(20);
         justify-content: space-between;
-        padding: 1.5rem 0;
+        padding: rem(15) 0;
         width: 100%;
 
         svg {
-            height: 2rem;
-            width: 2rem;
+            height: rem(20);
+            width: rem(20);
         }
 
         &:hover, &:focus, &:active {
@@ -32,7 +32,7 @@
     }
 
     &__body-inner {
-        padding-bottom: 4rem;
+        padding-bottom: rem(40);
         opacity: 0;
         transition: opacity .5s ease;
     }
