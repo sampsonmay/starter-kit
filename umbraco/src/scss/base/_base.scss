@@ -1,6 +1,8 @@
 @use "../settings" as *;
 
 :root {
+    --font: #{$font};
+
     --page-width: 160rem;
     
     --grid-margins: 2rem;

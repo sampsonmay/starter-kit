@@ -8,8 +8,22 @@
         "watch": "webpack --watch",
         "build": "webpack --mode=production"
     },
-    "comments": {
-        "devDep": "npm install css-loader css-minimizer-webpack-plugin mini-css-extract-plugin remove-files-webpack-plugin sass sass-bulk-import-loader sass-loader terser-webpack-plugin webpack webpack-cli --save-dev",
-        "Dep": "npm install gsap headroom.js lodash normalize.css swiper"
+    "dependencies": {
+        "gsap": "^3.15.1",
+        "headroom.js": "^0.12.0",
+        "lodash": "^4.18.1",
+        "normalize.css": "^8.0.1",
+        "swiper": "^14.5.0"
+    },
+    "devDependencies": {
+        "css-loader": "^7.1.5",
+        "css-minimizer-webpack-plugin": "^8.0.0",
+        "mini-css-extract-plugin": "^2.10.2",
+        "remove-files-webpack-plugin": "^1.5.0",
+        "sass": "^1.109.0",
+        "sass-loader": "^17.1.1",
+        "terser-webpack-plugin": "^5.6.1",
+        "webpack": "^5.113.0",
+        "webpack-cli": "^7.3.3"
     }
 }

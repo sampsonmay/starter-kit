@@ -3,6 +3,14 @@
 $default: #000;
 
 
+// Section backgrounds (data-bg)
+// ----------------------------
+$backgrounds: (
+    "white": (bg: #fff, fg: $default),
+    // "light": (bg: ..., fg: ..., surface: ...),
+);
+
+
 // Fonts
 // ----------------------------
 $base-font-size:    18;

@@ -1,7 +1,10 @@
 import Headroom from "headroom.js";
 
 const Header = () => {
-    const headroom = new Headroom(document.querySelector("[data-header]"), {
+    const header = document.querySelector("[data-header]");
+    if (!header) return;
+
+    const headroom = new Headroom(header, {
         tolerance: {
             up: 15,
             down: 0

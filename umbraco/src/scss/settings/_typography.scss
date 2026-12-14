@@ -1,0 +1,22 @@
+@use "./settings" as *;
+@use "./mixins" as *;
+
+// Display
+@mixin display-large {}
+@mixin display-medium {}
+@mixin display-small {}
+
+// Headline
+@mixin headline-large {}
+@mixin headline-medium {}
+@mixin headline-small {}
+
+// Body
+@mixin body-large {}
+@mixin body-medium {}
+@mixin body-small {}
+
+// Label
+@mixin label-large {}
+@mixin label-medium {}
+@mixin label-small {}

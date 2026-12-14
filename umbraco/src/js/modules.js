@@ -4,7 +4,8 @@ import '../scss/modules.scss';
 (function () {
 
     const modules = {
-        '.editor':      () => import('./Modules/Editor')
+        '.editor':                  () => import('./Modules/Editor'),
+        '[data-accordion-group]':   () => import('./Modules/Accordion')
     };
 
     function importModule(importFunc) {

@@ -1,0 +1,33 @@
+@use "sass:map";
+@use "../settings" as *;
+
+// Spacing
+.section {
+    padding-block: var(--module-space);
+
+    &--flush {
+        padding-block: 0;
+    }
+}
+
+// Colours
+[data-bg] {
+    background: var(--section-bg);
+    color: var(--section-fg);
+}
+
+@each $name, $colours in $backgrounds {
+    [data-bg="#{$name}"] {
+        --section-bg: #{map.get($colours, bg)};
+        --section-fg: #{map.get($colours, fg)};
+
+        @if map.has-key($colours, surface) {
+            --section-surface: #{map.get($colours, surface)};
+        }
+    }
+
+    // Same background follows same background
+    .section[data-bg="#{$name}"] + .section[data-bg="#{$name}"] {
+        padding-top: 0;
+    }
+}

@@ -13,18 +13,27 @@ h1, h2, h3, h4, h5, h6, pre {
     }
 }
 
-.h1, .h2, .h3, .h4, .h5, .h6 {
-    a {
-        color: inherit;
-    }
-}
+// Type scale
+.display-large   { @include display-large; }
+.display-medium  { @include display-medium; }
+.display-small   { @include display-small; }
 
-.h1 {}
-.h2 {}
-.h3 {}
-.h4 {}
-.h5 {}
-.h6 {}
+.headline-large  { @include headline-large; }
+.headline-medium { @include headline-medium; }
+.headline-small  { @include headline-small; }
+
+.body-large      { @include body-large; }
+.body-medium     { @include body-medium; }
+.body-small      { @include body-small; }
+
+.label-large     { @include label-large; }
+.label-medium    { @include label-medium; }
+.label-small     { @include label-small; }
+
+:is(.display-large, .display-medium, .display-small,
+    .headline-large, .headline-medium, .headline-small) a {
+    color: inherit;
+}
 
 
 // Links

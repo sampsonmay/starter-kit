@@ -1,4 +1,4 @@
-import { OffCanvas, RemoveOcClasses } from '../Components/OffCanvas';
+import { OffCanvas, removeOcClasses } from '../Components/OffCanvas';
 
 const Navigation = () => {
 

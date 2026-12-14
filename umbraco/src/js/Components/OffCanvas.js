@@ -64,8 +64,8 @@ const OffCanvas = (id, openCallback = null, closeCallback = null, closeIfOpen = 
  */
 const OffCanvasKeyBindings = (() => {
     
-    window.addEventListener("keydown", function() {
-        if (event.keyCode === 27) {
+    window.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
             removeOcClasses();
             
             // Add a callback for doing other tasks to the 
